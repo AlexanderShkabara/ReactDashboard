@@ -18,7 +18,6 @@ export default function TasksTable({
     } else {
       delete queryParams[name];
     }
-
     router.get(route("task.index"), queryParams);
   };
 
@@ -153,9 +152,9 @@ export default function TasksTable({
                 <td className="px-3 py-2">
                   <img src={task.image_path} style={{ width: 60 }} />
                 </td>
-                {!hideProjectColumn && (
-                  <td className="px-3 py-2">{task.project.name}</td>
-                )}
+                {/*{!hideProjectColumn && (*/}
+                {/*  <td className="px-3 py-2">{task.project.name}</td>*/}
+                {/*)}*/}
                 <th className="px-3 py-2 text-gray-100 hover:underline">
                   <Link href={route("task.show", task.id)}>{task.name}</Link>
                 </th>
@@ -171,7 +170,7 @@ export default function TasksTable({
                 </td>
                 <td className="px-3 py-2 text-nowrap">{task.created_at}</td>
                 <td className="px-3 py-2 text-nowrap">{task.due_date}</td>
-                <td className="px-3 py-2">{task.createdBy.name}</td>
+                {/*<td className="px-3 py-2">{task.createdBy.name}</td>*/}
                 <td className="px-3 py-2 text-nowrap">
                   <Link
                     href={route("task.edit", task.id)}

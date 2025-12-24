@@ -29,28 +29,28 @@ export default function AuthenticatedLayout({ user, header, children }) {
                   Dashboard
                 </NavLink>
                 <NavLink
-                  href={route("project.index")}
-                  active={route().current("project.index")}
+                  href={route("projects.index")}
+                  active={route().current("projects.index")}
                 >
                   Projects
                 </NavLink>
                 <NavLink
-                  href={route("task.index")}
-                  active={route().current("task.index")}
+                  href={route("tasks.index")}
+                  active={route().current("tasks.index")}
                 >
                   All Tasks
                 </NavLink>
                 <NavLink
-                  href={route("user.index")}
-                  active={route().current("user.index")}
-                >
-                  Users
-                </NavLink>
-                <NavLink
-                  href={route("task.myTasks")}
-                  active={route().current("task.myTasks")}
+                  href={route("tasks.myTasks")}
+                  active={route().current("tasks.myTasks")}
                 >
                   My Tasks
+                </NavLink>
+                <NavLink
+                  href={route("users.index")}
+                  active={route().current("users.index")}
+                >
+                  Users
                 </NavLink>
               </div>
             </div>
